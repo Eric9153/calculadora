@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadora com Imagens</title>
+  <link rel="stylesheet" href="calc.css" />
+</head>
+<body>
+  <div class="calculadora">
+    <div class="tela">
+      <div class="anterior" id="anterior"></div>
+      <div class="atual" id="atual">0</div>
+    </div>
+
+    <div class="botoes">
+      <!-- Linha 1 -->
+      <button data-action="clear"><span class="numero">AC</span><img src="img/amarelo.png" alt="AC"></button>
+      <button data-action="del"><span class="numero">DEL</span><img src="img/anti.png" alt="DEL"></button>
+      <button data-op="÷"><span class="numero">÷</span><img src="img/azul2.png" alt="Dividir"></button>
+      <button data-op="×"><span class="numero">×</span><img src="img/caminhao.png" alt="Multiplicar"></button>
+
+      <!-- Linha 2 -->
+      <button data-num="7"><span class="numero">7</span><img src="img/macon.png" alt="7"></button>
+      <button data-num="8"><span class="numero">8</span><img src="img/marron.png" alt="8"></button>
+      <button data-num="9"><span class="numero">9</span><img src="img/f1.png" alt="9"></button>
+      <button data-op="-"><span class="numero">−</span><img src="img/bomb.png" alt="Subtrair"></button>
+
+      <!-- Linha 3 -->
+      <button data-num="4"><span class="numero">4</span><img src="img/amr.png" alt="4"></button>
+      <button data-num="5"><span class="numero">5</span><img src="img/verde.png" alt="5"></button>
+      <button data-num="6"><span class="numero">6</span><img src="img/vrum.png" alt="6"></button>
+      <button data-op="+"><span class="numero">+</span><img src="img/azul3.png" alt="Somar"></button>
+
+      <!-- Linha 4 -->
+      <button data-num="1"><span class="numero">1</span><img src="img/mc.png" alt="1"></button>
+      <button data-num="2"><span class="numero">2</span><img src="img/pm.png" alt="2"></button>
+      <button data-num="3"><span class="numero">3</span><img src="img/cct.png" alt="3"></button>
+      <button data-action="equals" class="igual"><span class="numero">=</span><img src="img/storn.png" alt="Igual"></button>
+
+      <!-- Linha 5 -->
+      <button data-num="0" class="zero"><span class="numero">0</span><img src="img/verde2.png" alt="0"></button>
+      <button data-num="."><span class="numero">.</span><img src="img/azul.png" alt="Ponto"></button>
+    </div>
+  </div>
+
+  <script src="calc.js"></script>
+</body>
+</html>
